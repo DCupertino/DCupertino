@@ -1,17 +1,17 @@
 <h1 align="center">Hi 👋, I'm Davidson Cupertino</h1>
 <h3 align="center">A budding C++ developer</h3>
 
-- 🔭 I’m currently working on **Site de cosméticos "BIA`S COSMÉTICOS"**
+- 🔭 I’m currently working on **WebSite to "BIA`S COSMÉTICOS"**
 
-- 🌱 I’m currently learning **SQL e back-end**
+- 🌱 I’m currently learning **SQL and back-end**
 
-- 👯 I’m looking to collaborate on **Projetos de fullstack, embarcados, frontend**
+- 👯 I’m looking to collaborate on **Fullstacks projects, embarked, frontend**
 
 - 📫 How to reach me **davidsonnt.cupertino05@gmail.com**
 
 - 📄 Know about my experiences [Resume](https://drive.google.com/file/d/1SZUYdQkwTFMXNRsYar3bninA-v3PDihL/view?usp=drive_link)
 
-- ⚡ Fun fact **Sou amante de desenvolvimento tecnológico com embarcados. Adoro participar de iniciações científicas e projetos em grupo para algum benefício em prol da sociedade.**
+- ⚡ Fun fact **I'm a lover of technological development with embarked. I love participating in scientific initiations and group projects for some benefit for society.**
 
 <h3 align="left">Connect with me:</h3>
 <p align="left">
