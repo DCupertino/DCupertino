@@ -5,7 +5,7 @@
 
 - 🌱 I’m currently learning **SQL and back-end**
 
-- 👯 I’m looking to collaborate on **Fullstacks projects, embarked, frontend**
+- 👾 I’m looking to collaborate on **Fullstacks projects, embarked, frontend**
 
 - 📫 How to reach me **davidsonnt.cupertino05@gmail.com**
 
