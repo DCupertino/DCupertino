@@ -1,7 +1,7 @@
 <h1 align="center">Hi 👋, I'm Davidson Cupertino</h1>
 <h3 align="center">A budding C++ developer</h3>
 
-- 🔭 I’m currently working on **Site de cosméticos "BIA`S CÓSMETICOS"**
+- 🔭 I’m currently working on **Site de cosméticos "BIA`S COSMÉTICOS"**
 
 - 🌱 I’m currently learning **SQL e back-end**
 
