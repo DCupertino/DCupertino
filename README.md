@@ -3,7 +3,7 @@
   Computer Science student & Software Developer focused on Full-Stack and Embedded Systems.
 </p>
 <p align="center">
-  📫 Reach me at: <a href="mailto:davidsonnt.cupertino05@gmail.com"><strong>davidsonnt.cupertino05@gmail.com</strong></a>
+  📫 Reach me at: <a href="mailto:davidsoncpwork@gmail.com"><strong>davidsonnt.cupertino05@gmail.com</strong></a>
 </p>
 
 # 💻 Tech Stack:
